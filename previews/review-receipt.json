@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 132864,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-great-ocean-road-b100\\dist\\corridor-great-ocean-road-b100.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-great-ocean-road-b100/dist/corridor-great-ocean-road-b100.10d",
     "sha256": "3cd471dac7d0946a7757dce92ed7507ea4d4fc75a6eec70ac2592f51bd6ea022"
   },
   "textures": {
