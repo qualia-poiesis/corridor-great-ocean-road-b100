@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 660416,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-great-ocean-road-b100\\dist\\corridor-great-ocean-road-b100.10d",
+    "path": "corridor-great-ocean-road-b100/dist/corridor-great-ocean-road-b100.10d",
     "sha256": "a46f6fc5ff80923e522c31d6fded50c5379abe4bad244d2e788a2f2c9f87326d"
   },
   "textures": {
     "asset_key": "outputs/corridor-great-ocean-road-b100.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-great-ocean-road-b100\\dist\\corridor-great-ocean-road-b100.hmc",
+    "hmc_path": "corridor-great-ocean-road-b100/dist/corridor-great-ocean-road-b100.hmc",
     "hmc_sha256": "dd9517e7674aa49ddf5217694405a6ef5e9adb32215a47bc65e6b2dc288934e9",
     "requested": 0,
     "resident": 0
