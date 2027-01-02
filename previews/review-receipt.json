@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      252.0,
-      8.479999542236328,
-      252.0
+      257.0177307128906,
+      8.542499542236328,
+      257.0177307128906
     ],
     "bounds_min": [
-      -252.0,
-      0.0,
-      -252.0
+      -257.0177307128906,
+      -0.01589583232998848,
+      -257.0177307128906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 1005.8433837890625,
+    "camera_distance": 1025.869873046875,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      4.239999771118164,
+      4.263301849365234,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 1005.8433837890625,
+    "requested_camera_distance": 1025.869873046875,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 7632,
-    "vertex_count": 3892,
+    "triangle_count": 47888,
+    "vertex_count": 24020,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 132864,
-    "path": "\\/?/<workspace>/poiesis/corridor-great-ocean-road-b100/dist/corridor-great-ocean-road-b100.10d",
-    "sha256": "3cd471dac7d0946a7757dce92ed7507ea4d4fc75a6eec70ac2592f51bd6ea022"
+    "bytes": 660416,
+    "path": "\\\\?\\C:\\github\\poiesis\\corridor-great-ocean-road-b100\\dist\\corridor-great-ocean-road-b100.10d",
+    "sha256": "a46f6fc5ff80923e522c31d6fded50c5379abe4bad244d2e788a2f2c9f87326d"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/corridor-great-ocean-road-b100.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-great-ocean-road-b100\\dist\\corridor-great-ocean-road-b100.hmc",
+    "hmc_sha256": "dd9517e7674aa49ddf5217694405a6ef5e9adb32215a47bc65e6b2dc288934e9",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 163404,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 669794,
+      "camera_distance_applied": 1025.869873046875,
+      "camera_distance_requested": 1025.869873046875,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.263301849365234,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "f1486199ea8eecd80e6d2b7c0780ad21a99628a6ef262f82c0f5a282f05b18b8",
-      "width": 2048
+      "height": 768,
+      "sha256": "6f87dc2aee68700dd32233746f1631e38b6bf8956f9af5338f75d70535ac18a7",
+      "width": 768
     },
     {
-      "bytes": 113410,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 666159,
+      "camera_distance_applied": 1025.869873046875,
+      "camera_distance_requested": 1025.869873046875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.263301849365234,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "bd01b4c252689f01ce8c7740e142ed0899e11743fdb0c25b87f91c06d77856a1",
-      "width": 2048
+      "height": 768,
+      "sha256": "9c7c6c79b96ae3e8af3ace685487912e7f0bbd5c701713936432b5a831bf9d0b",
+      "width": 768
     },
     {
-      "bytes": 108979,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 666242,
+      "camera_distance_applied": 1025.869873046875,
+      "camera_distance_requested": 1025.869873046875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.263301849365234,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "338eae1a731407bb6037bb5bbca9ec6980e321e61912d2faf812b4bb41fa82c7",
-      "width": 2048
+      "height": 768,
+      "sha256": "d0c0d2364275bfb86c638a28a5325bad3bce73adf336dea693e9fbef45c1591e",
+      "width": 768
     }
   ]
 }
